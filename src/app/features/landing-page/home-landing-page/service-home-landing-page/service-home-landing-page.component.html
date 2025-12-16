@@ -1,0 +1,42 @@
+<section class="bg-[#F9FAFB]">
+
+  <div class="container">
+    <h2
+      class="text-(--text-default) font-bold text-[length:var(--text-2xl)] md:text-[length:var(--text-3xl)] leading-[length:var(--text-3xl)] md:leading-[38px] mb-5 ">
+      {{ 'services.sectionTitle' | translate }}
+    </h2>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 mt-[32px] ">
+
+      <div class="bg-(--background-card) rounded-(--radius-lg) border border-(--border-neutral-primary) p-5 space-y-5 ">
+
+        <div class="w-[48px] h-[48px] rounded-full bg-(--icon-bg-brand-light) flex items-center justify-center ">
+          <img class="" src="assets/images/book-04.svg" loading="lazy" alt="img">
+        </div>
+        <div class="">
+          <h3 class="font-bold text-[18px] leading-[28px] text-(--text-display) ">
+            {{ 'services.cards.0.title' | translate }}
+          </h3>
+          <p class="font-normal text-[16px] leading-[24px] text-(--text-display) mt-2 ">
+            {{ 'services.cards.0.description' | translate }}
+          </p>
+        </div>
+        <div class="flex items-center gap-3 ">
+          <button
+            class="text-(--text-default) font-medium text-[16px] leading-[24px] border border-(--border-neutral-primary) hover:bg-(--button-background-neutral-default) transition duration-300 rounded-(--radius-sm) px-3 py-2 ">
+            {{ 'services.cards.0.detailsButton' | translate }}
+          </button>
+          <button
+            class="text-(--text-oncolor-primary) bg-(--button-background-primary-default) hover:bg-(--button-background-primary-hover) transition duration-300 font-medium text-[16px] leading-[24px] rounded-(--radius-sm) px-3 py-2 ">
+            {{ 'services.cards.0.startButton' | translate }}
+          </button>
+        </div>
+
+      </div>
+
+
+    </div>
+
+  </div>
+
+</section>

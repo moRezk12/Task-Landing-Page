@@ -1,0 +1,41 @@
+<section class="
+    relative
+    h-[calc(100vh-72px)]
+    bg-[url('/assets/images/heroSection.jpg')]
+    bg-cover
+    bg-center
+  ">
+  <!-- Overlay -->
+  <div class="absolute inset-0 bg-[#092A1E]/80"></div>
+
+  <!-- Content -->
+  <div class="relative container h-full flex items-center justify-start">
+    <div class="w-full md:w-[70%] lg:w-[50%] ">
+      <h2
+        class="text-(--text-oncolor-primary) font-semibold  text-[length:var(--text-4xl)] md:text-[length:var(--text-5xl)] lg:text-[length:var(--text-6xl)] leading-[40px] md:leading-[60px] lg:leading-[72px] tracking-[-0.02em] ">
+        {{ 'hero.title' | translate }}
+      </h2>
+      <p class="text-(--text-oncolor-primary) font-normal  text-[length:var(--text-lg)] md:text-[length:var(--text-xl)] lg:text-[length:var(--text-xl)] leading-[25px] md:leading-[30px]  my-[22px]">
+        {{ 'hero.description' | translate }}
+      </p>
+      <!-- Search -->
+      <div class="  flex items-center gap-3  ">
+        <div
+          class="flex-1 flex justify-between items-center gap-3 bg-(--background-white) rounded-(--radius-sm) px-3 py-2 ">
+          <div class="flex items-center gap-3 ">
+            <i class="fa-solid fa-magnifying-glass text-(--icon-default) text-[length:var(--text-xl)]"></i>
+            <input type="text" name="" id="" placeholder="{{ 'hero.searchPlaceholder' | translate }}"
+              class="text-(--form-field-text-focused) text-[length:var(--size-md)] leading-[length:var(--text-line-height-md)] outline-none w-full bg-transparent  " />
+          </div>
+          <i class="fa-solid fa-microphone text-(--icon-default) text-[length:var(--text-xl)]"></i>
+        </div>
+        <div class="w-fit  gap-3 bg-(--background-white) rounded-(--radius-sm) px-5 py-2  ">
+          <button
+            class="text-(--text-default) font-medium text-[length:var(--size-md)] leading-[length:var(--text-line-height-md)]">
+            {{ 'hero.searchButton' | translate }}
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

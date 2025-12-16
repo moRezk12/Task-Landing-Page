@@ -1,0 +1,12 @@
+@keyframes animationMenu {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+
+.animationMenu {
+  animation: animationMenu 0.3s ease-out forwards;
+}

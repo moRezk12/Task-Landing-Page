@@ -1,0 +1,91 @@
+<header class="bg-[var(--background-white)] py-3 px-4 md:px-8 shadow-sm relative z-50">
+
+  <div class="container mx-auto flex justify-between items-center">
+
+    <!-- Logo + Nav -->
+    <div class="flex items-center gap-10">
+
+      <!-- Logo -->
+      <div class="logo w-[70px] h-[60px] flex-shrink-0">
+        <img class="w-full h-full" src="assets/images/Logo (transparent-background) 1.svg" loading="lazy" alt="Logo" />
+      </div>
+
+      <!-- Navigation Desktop -->
+      <nav class="hidden md:block">
+        <ul class="flex gap-10">
+          <li *ngFor="let link of navLinks">
+            <a [routerLink]="link.path" [ngClass]="{
+                 'text-[var(--text-default)]': !isActive(link.path),
+                 'text-[var(--button-background-primary-default)]': isActive(link.path),
+                 'hover:text-[var(--button-background-primary-default)] transition-colors duration-300': true
+               }" class="font-medium text-[16px] leading-[24px]">
+              {{ link.key | translate }}
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Mobile menu button -->
+      <button class="lg:hidden" (click)="toggleMobileMenu()">
+        <i class="fa-solid fa-bars text-[24px] text-[var(--icon-default)]"></i>
+      </button>
+
+    </div>
+
+    <!-- Icons -->
+    <div class="flex items-center gap-6">
+      <i class="fa-solid fa-magnifying-glass text-[20px] text-[var(--icon-default)] cursor-pointer"></i>
+      <div class="w-fit cursor-pointer " (click)="toggleLanguage()">
+        <img src="assets/images/Leading Icon.svg" loading="lazy" alt="icon" class="w-[24px] h-[24px] cursor-pointer" />
+      </div>
+      <i class="fa-regular fa-user text-[20px] text-[var(--icon-default)] cursor-pointer"></i>
+    </div>
+
+  </div>
+
+  <!-- Mobile Menu Overlay + Slide-in -->
+
+<div
+  class="fixed inset-0 z-40 transition-opacity duration-300"
+  [ngClass]="{
+    'opacity-100 pointer-events-auto': isMobileMenuOpen,
+    'opacity-0 pointer-events-none': !isMobileMenuOpen
+  }"
+>
+
+    <!-- Overlay -->
+    <div (click)="closeMobileMenu()" class="absolute inset-0 bg-black/50"></div>
+
+    <!-- Side Menu -->
+    <div class="relative bg-[var(--background-white)] w-64 max-w-full h-full shadow-xl p-[30px]
+         transition-transform duration-300" [ngClass]="{
+    'translate-x-0': isMobileMenuOpen,
+    '-translate-x-full': !isMobileMenuOpen && !isRtl(),
+    'translate-x-full': !isMobileMenuOpen && isRtl(),
+    'left-0': !isRtl(),
+    'right-0': isRtl()
+  }">
+
+      <!-- Close Button -->
+      <div class="w-full  flex justify-end ">
+        <button (click)="closeMobileMenu()">
+          <i class="fa-solid fa-xmark text-[24px] text-[var(--icon-default)]"></i>
+        </button>
+      </div>
+
+      <!-- Menu Items -->
+      <nav class="mt-16 flex flex-col gap-6 px-6">
+        <a *ngFor="let link of navLinks" [routerLink]="link.path" (click)="closeMobileMenu()" [ngClass]="{
+             'text-[var(--text-default)]': !isActive(link.path),
+             'text-[var(--button-background-primary-default)]': isActive(link.path),
+             'hover:text-[var(--button-background-primary-default)] transition-colors duration-300': true
+           }" class="font-medium text-[16px] leading-[24px] block">
+          {{ link.key | translate }}
+        </a>
+      </nav>
+    </div>
+  </div>
+
+
+
+</header>

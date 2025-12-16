@@ -1,0 +1,68 @@
+{
+  "header": {
+    "home": "Home",
+    "services": "Services",
+    "repository": "Repository",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "Digital Repository",
+    "description": "The digital repository is a platform that provides a secure and efficient way to store and manage digital documents.",
+    "searchButton": "Search",
+    "searchPlaceholder": "Search in the digital repository"
+  },
+  "services": {
+    "sectionTitle": "Services",
+    "cards": [
+      {
+        "title": "Request Manuscript",
+        "description": "Additional text for the card content",
+        "detailsButton": "Service Details",
+        "startButton": "Start Service"
+      }
+    ]
+  },
+  "waqfLibraries": {
+    "sectionTitle": "Waqf Libraries",
+    "viewAllButton": "View All",
+    "exploreButton": "Explore"
+  },
+  "latestAdditions": {
+    "sectionTitle": "Latest Additions",
+    "viewAll": "View All",
+    "type1": "Manuscript",
+    "library1": "Aref Hikmah Library"
+
+  },
+  "footer": {
+      "lastUpdate": {
+      "label": "Last updated",
+      "timezone": "Saudi Arabia time"
+    },
+    "summary" : {
+      "title" : "summary",
+      "links": {
+        "Services" : "Services",
+        "WaqfLibraries" : "Waqf Libraries",
+        "Browsethewarehouse" : "Browse the warehouse",
+        "Electronicparticipation" : "Electronic participation",
+        "Login" : "Login"
+      }
+    },
+    "Importantlinks" : {
+      "title" : "Important links",
+      "links" :{
+        "KingAbdulazizComplexforEndowedLibraries" : "King Abdulaziz Complex for Endowed Libraries",
+        "PrivacyandTermsofUse" : "Privacy and Terms of Use",
+        "Servicelevelagreement" : "Service level agreement",
+        "FAQ" :"FAQ",
+        "Contactus":"Contact us"
+      }
+    },
+    "followUs":"Follow us",
+    "accessibilityTools":"Tools for accessibility and accessibility",
+    "copyright" : "All rights reserved to King Abdulaziz Complex for Endowed Libraries © 2025",
+    "lastUpdates" : "Last updated: 19/03/2025"
+
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "header": {
+    "home": "الرئيسية",
+    "services": "الخدمات",
+    "repository": "تصفح المستودع",
+    "contact": "تواصل معنا"
+  },
+  "hero": {
+    "title": "المستودع الرقمي",
+    "description": "المستودع الرقمي هو منصة تقدم طريقة آمنة وفعالة لتخزين وإدارة المستندات الرقمية.",
+    "searchButton": "بحث",
+    "searchPlaceholder": "البحث في المستودع الرقمي"
+  },
+  "services": {
+    "sectionTitle": "الخدمات",
+    "cards": [
+      {
+        "title": "طلب مخطوط",
+        "description": "نص إضافي لمحتوى البطاقة",
+        "detailsButton": "تفاصيل الخدمة",
+        "startButton": "ابدأ الخدمة"
+      }
+    ]
+  },
+  "waqfLibraries": {
+    "sectionTitle": "المكتبات الوقفية",
+    "viewAllButton": "عرض الكل",
+    "exploreButton": "استعراض"
+  },
+  "latestAdditions": {
+    "sectionTitle": "أحدث الإضافات",
+    "viewAll": "عرض الكل",
+    "type1": "مخطوط",
+    "library1": "مكتبة عارف حكمة"
+  },
+  "footer": {
+    "lastUpdate": {
+      "label": "تاريخ آخر تعديل",
+      "timezone": "بتوقيت السعودية"
+    },
+    "summary": {
+      "title": "ملخص",
+      "links": {
+        "Services": "الخدمات",
+        "WaqfLibraries": "المكتبات الوقفية",
+        "Browsethewarehouse": "تصفح المستودع",
+        "Electronicparticipation": "المشاركة الإلكترونية",
+        "Login": "تسجيل الدخول"
+      }
+    },
+    "Importantlinks": {
+      "title": "روابط مهمة",
+      "links": {
+        "KingAbdulazizComplexforEndowedLibraries": "مجمع الملك عبدالعزيز للمكتبات الوقفية",
+        "PrivacyandTermsofUse": "الخصوصية وشروط الاستخدام",
+        "Servicelevelagreement": "اتفاقية مستوى الخدمة",
+        "FAQ": "الأسئلة الشائعة",
+        "Contactus": "اتصل بنا"
+      }
+    },
+    "followUs": "تابعنا",
+    "accessibilityTools": "أدوات الوصول والتوافق",
+    "copyright": "جميع الحقوق محفوظة لمجمع الملك عبدالعزيز للمكتبات الوقفية © 2025",
+    "lastUpdates": "تاريخ آخر تعديل: 04/12/2020"
+  }
+}

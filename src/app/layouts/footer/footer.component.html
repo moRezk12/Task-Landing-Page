@@ -1,0 +1,123 @@
+<div>
+
+  <div class="container">
+    <div class="bg-(--background-white) py-[20px] ">
+      <p class="text-[#000000] font-normal text-(lenght:var(--text-sm)) leading-(lenght:var(--text-line-height-sm)) ">
+          {{ 'footer.lastUpdate.label' | translate }}:
+  {{ lastUpdatedAt | date:'dd/MM/yyyy - h:mm a' }}
+  {{ 'footer.lastUpdate.timezone' | translate }}
+      </p>
+    </div>
+  </div>
+  <div class="bg-(--background-SA-Flag) py-[30px]  ">
+    <div class="container">
+      <div class=" grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5  ">
+        <div class="space-y-5">
+          <div class="border-b border-b-[#FFFFFF]/30">
+            <h3 class="text-(--text-oncolor-primary) font-medium text-[16px] leading-[24px] mb-3 ">
+              {{ 'footer.summary.title' |  translate }}
+            </h3>
+          </div>
+          <div>
+            <ul class=" list-disc space-y-3 ">
+              <li class="text-(--link-oncolor) font-normal text-[14px] leading-[20px] ">
+                {{ 'footer.summary.links.Services' |  translate }}
+              </li>
+              <li class="text-(--link-oncolor) font-normal text-[14px] leading-[20px] ">
+                {{ 'footer.summary.links.WaqfLibraries' |  translate }}
+              </li>
+              <li class="text-(--link-oncolor) font-normal text-[14px] leading-[20px] ">
+                {{ 'footer.summary.links.Browsethewarehouse' |  translate }}
+              </li>
+              <li class="text-(--link-oncolor) font-normal text-[14px] leading-[20px] ">
+                {{ 'footer.summary.links.Electronicparticipation' |  translate }}
+              </li>
+              <li class="text-(--link-oncolor) font-normal text-[14px] leading-[20px] ">
+                {{ 'footer.summary.links.Login' |  translate }}
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="space-y-5">
+          <div class="border-b border-b-[#FFFFFF]/30">
+            <h3 class="text-(--text-oncolor-primary) font-medium text-[16px] leading-[24px] mb-3 ">
+              {{ 'footer.Importantlinks.title' |  translate }}
+            </h3>
+          </div>
+          <div>
+            <ul class=" list-disc space-y-3 ">
+              <li class="text-(--link-oncolor) font-normal text-[14px] leading-[20px] ">
+                {{ 'footer.Importantlinks.links.KingAbdulazizComplexforEndowedLibraries' |  translate }}
+              </li>
+              <li class="text-(--link-oncolor) font-normal text-[14px] leading-[20px] ">
+                {{ 'footer.Importantlinks.links.PrivacyandTermsofUse' |  translate }}
+              </li>
+              <li class="text-(--link-oncolor) font-normal text-[14px] leading-[20px] ">
+                {{ 'footer.Importantlinks.links.Servicelevelagreement' |  translate }}
+              </li>
+              <li class="text-(--link-oncolor) font-normal text-[14px] leading-[20px] ">
+                {{ 'footer.Importantlinks.links.FAQ' |  translate }}
+              </li>
+              <li class="text-(--link-oncolor) font-normal text-[14px] leading-[20px] ">
+                {{ 'footer.Importantlinks.links.Contactus' |  translate }}
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="space-y-5">
+          <div class="border-b border-b-[#FFFFFF]/30">
+            <h3 class="text-(--text-oncolor-primary) font-medium text-[16px] leading-[24px] mb-3 ">
+              {{ 'footer.followUs' |  translate }}
+            </h3>
+          </div>
+          <div>
+            <div
+              class="w-fit flex justify-center items-center border border-[#FFFFFF]/30 rounded-(--radius-sm) py-3 px-3 ">
+              <!-- X Twitter -->
+              <i class="fa-brands fa-x-twitter text-(--icon-oncolor) text-[length:var(--text-sm)]"></i>
+            </div>
+          </div>
+          <div class="border-b border-b-[#FFFFFF]/30">
+            <h3 class="text-(--text-oncolor-primary) font-medium text-[16px] leading-[24px] mb-3 ">
+              {{ 'footer.accessibilityTools' |  translate }}
+            </h3>
+          </div>
+          <div class="flex items-center gap-3 ">
+            <div
+              class="w-fit flex justify-center items-center border border-[#FFFFFF]/30 rounded-(--radius-sm) py-3 px-3 ">
+              <img src="assets/images/Leading Icon (1).svg" loading="lazy" alt="icon-img">
+            </div>
+            <div
+              class="w-fit flex justify-center items-center border border-[#FFFFFF]/30 rounded-(--radius-sm) py-3 px-3 ">
+              <!-- search plus -->
+              <img src="assets/images/Icon.svg" loading="lazy" alt="icon-img">
+            </div>
+            <div
+              class="w-fit flex justify-center items-center border border-[#FFFFFF]/30 rounded-(--radius-sm) py-3 px-3 ">
+              <!-- eye -->
+              <img src="assets/images/Icon (1).svg" loading="lazy" alt="icon-img">
+
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pt-[100px] flex items-center justify-between ">
+        <div>
+          <h4 class="text-(--text-oncolor-primary) font-normal text-[14px] leading-[20px]">
+            {{ 'footer.copyright' |  translate }}
+          </h4>
+          <p
+            class="text-(--text-oncolor-primary) font-normal text-(length:var(--text-sm)) leading-(length:var(--text-line-height-sm)) mt-2">
+            {{ 'footer.lastUpdates' |  translate }}
+          </p>
+        </div>
+        <div class="flex justify-end items-center ">
+          <img class=" w-[66px] h-[68px] " src="assets/images/Logo Placeholder.svg" loading="lazy" alt="logo-img">
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</div>

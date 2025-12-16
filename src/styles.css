@@ -1,0 +1,217 @@
+/* You can add global styles to this file, and also import other style files */
+
+/* @import "flag-icons/css/flag-icons.min.css"; */
+
+
+@import "tailwindcss";
+
+@theme {
+  /* colors */
+  --background-white: #FFFFFF;
+  --background-card: #FFFFFF;
+
+  --background-SA-Flag: #074D31;
+  --button-background-primary-default: #1B8354;
+  --button-background-neutral-default: #F3F4F6;
+  --button-background-primary-hover: #166E46;
+
+  --text-default: #161616;
+  --text-display: #1F2A37;
+  --text-oncolor-primary: #FFFFFF;
+
+  --icon-bg-brand-light: #F3FCF6;
+  --icon-default: #161616;
+  --icon-oncolor: #FFFFFF;
+
+  --form-field-background-default: #FFFFFF;
+  --form-field-border-default: #9DA4AE;
+  --form-field-text-focused: #384250;
+
+
+  --border-neutral-primary: #D2D6DB;
+  --border-neutral-secondary: #E5E7EB;
+
+  --tag-background-neutral-light: #F9FAFB;
+  --tag-text-neutral: #1F2A37;
+
+  --link-oncolor: #FFFFFF;
+
+  /* font size */
+  --text-xl : 1.25rem; /* 20px */
+  --text-2xl : 1.5rem; /* 24px */
+  --text-3xl : 1.875rem; /* 30px */
+  --text-4xl : 2.25rem; /* 36px */
+  --text-5xl : 3rem; /* 48px */
+  --text-6xl : 3.75rem; /* 60px */
+  --size-sm : 8px;
+  --size-xs : 12px;
+  --size-md : 16px;
+  --size-lg : 24px;
+  --size-xl : 32px;
+  --size-2xl : 40px;
+  --size-3xl : 48px;
+  --size-4xl : 64px;
+  --size-5xl : 80px;
+
+  /*  */
+  --text-line-height-base : 1.5;
+  --text-line-height-lg : 1.75;
+  --text-line-height-sm : 1.25;
+  --text-line-height-xs : 1.125;
+  --text-line-height-md : 1.6;
+
+
+
+  /* border radius */
+  --radius-sm : 4px;
+  --radius-md : 8px;
+  --radius-lg : 16px;
+
+}
+
+
+
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+
+
+@font-face {
+  font-family: 'Nunito Sans';
+  src: url('/assets/fonts/font-en/NunitoSans-VariableFont_YTLC,opsz,wdth,wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  unicode-range: U+0020-007F, U+00A0-00FF;
+}
+
+@font-face {
+  font-family: 'Nunito Sans';
+  src: url('/assets/fonts/font-en/NunitoSans-Italic-VariableFont_YTLC,opsz,wdth,wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
+  unicode-range: U+0020-007F, U+00A0-00FF;
+}
+
+/* // Google Fonts - Cairo Font */
+/* Arabic - Cairo */
+@font-face {
+  font-family: 'Cairo';
+  src: url('/assets/fonts/font-ar/Cairo-ExtraLight.ttf') format('truetype');
+  font-weight: 200;
+  unicode-range: U+0600-06FF;
+}
+
+@font-face {
+  font-family: 'Cairo';
+  src: url('/assets/fonts/font-ar/Cairo-Light.ttf') format('truetype');
+  font-weight: 300;
+  unicode-range: U+0600-06FF;
+}
+
+@font-face {
+  font-family: 'Cairo';
+  src: url('/assets/fonts/font-ar/Cairo-Regular.ttf') format('truetype');
+  font-weight: 400;
+  unicode-range: U+0600-06FF;
+}
+
+@font-face {
+  font-family: 'Cairo';
+  src: url('/assets/fonts/font-ar/Cairo-Medium.ttf') format('truetype');
+  font-weight: 500;
+  unicode-range: U+0600-06FF;
+}
+
+@font-face {
+  font-family: 'Cairo';
+  src: url('/assets/fonts/font-ar/Cairo-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  unicode-range: U+0600-06FF;
+}
+
+@font-face {
+  font-family: 'Cairo';
+  src: url('/assets/fonts/font-ar/Cairo-Bold.ttf') format('truetype');
+  font-weight: 700;
+  unicode-range: U+0600-06FF;
+}
+
+@font-face {
+  font-family: 'Cairo';
+  src: url('/assets/fonts/font-ar/Cairo-ExtraBold.ttf') format('truetype');
+  font-weight: 800;
+  unicode-range: U+0600-06FF;
+}
+
+@font-face {
+  font-family: 'Cairo';
+  src: url('/assets/fonts/font-ar/Cairo-Black.ttf') format('truetype');
+  font-weight: 900;
+  unicode-range: U+0600-06FF;
+}
+
+
+
+
+
+/* // Global Style */
+
+* {
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: 'Cairo', 'Nunito Sans', sans-serif;
+  background-color: var(--background-white);
+  overflow-x: hidden;
+}
+
+html {
+  overflow-x: hidden;
+}
+
+
+a {
+  text-decoration: none;
+}
+
+
+input {
+  outline: none;
+  border: none;
+}
+
+select,
+textarea {
+  outline: none;
+}
+
+ul {
+  list-style: none;
+}
+
+button,
+a {
+  cursor: pointer;
+}
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+
+  @media (max-width: 768px) {
+    width: 95%;
+  }
+
+}
+
+section {
+  padding: 90px 0;
+
+  @media (max-width: 768px) {
+    padding: 60px 0;
+  }
+
+}
+
